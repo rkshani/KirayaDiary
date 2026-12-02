@@ -1,0 +1,60 @@
+Kiraya Diary: Rent Manager helps landlords keep a simple record of their properties, tenants, monthly rent, bills and payments, all in one place on the phone.
+
+The app works fully offline. It needs no account and no sign-up, and your records stay on your device.
+
+PROPERTIES AND UNITS
+• Add your properties and the units in each one (flat, shop or room)
+• See which units are vacant and which are occupied
+• Edit or delete a property or unit at any time
+
+TENANTS
+• Save tenant name, phone number and an ID card photo
+• Link each tenant to a unit, with rent amount and start date
+• Record the advance or security deposit
+
+LEASE
+• Save lease start and end dates
+• Set a yearly rent increase percentage
+• Keep a photo of the rent agreement
+
+MONTHLY RENT
+• A rent entry is added for each tenant every month
+• See each entry as paid, partly paid or unpaid
+• Home screen shows this month's rent due, amount collected, amount pending and tenants who are late
+
+PAYMENTS
+• Record full or partial payments
+• Note the payment method: cash, bank transfer or other
+• View the payment history of each tenant
+
+RECEIPTS
+• Make a rent receipt as a PDF after a payment
+• Share the receipt with the tenant through any app on your phone
+
+BILLS
+• Add electricity, gas and water bills
+• Split a bill between tenants or units
+• The share is added to each tenant's dues
+
+EXPENSES AND PROFIT
+• Record property expenses such as repairs and maintenance
+• See income, expenses and profit
+
+REPORTS
+• Monthly and yearly income
+• Report for each property
+• List of pending dues
+• Export reports as PDF or CSV files
+
+TENANT MOVE-OUT
+• Work out the final settlement when a tenant leaves
+• Record deposit return or deductions
+• The unit is marked vacant again
+
+BACKUP AND RESTORE
+• Save a backup file of your data and photos to a folder you choose
+• Restore your data from that backup file, for example on a new phone
+
+Because the app does not use the internet, please keep a backup file in a safe place. If the app is removed or the phone is lost, data without a backup cannot be recovered.
+
+Kiraya Diary is a record-keeping tool. It does not collect rent, send money or give legal or financial advice.

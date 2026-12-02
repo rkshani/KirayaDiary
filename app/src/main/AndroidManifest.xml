@@ -10,15 +10,15 @@
 
     <!-- App lock (fingerprint) is hidden for now, so drop the permissions the biometric
          library adds. Delete these two lines when the app lock comes back. -->
-    <uses-permission android:name="android.permission.USE_BIOMETRIC" tools:node="remove" />
-    <uses-permission android:name="android.permission.USE_FINGERPRINT" tools:node="remove" />
+<!--    <uses-permission android:name="android.permission.USE_BIOMETRIC" tools:node="remove" />-->
+<!--    <uses-permission android:name="android.permission.USE_FINGERPRINT" tools:node="remove" />-->
 
     <application
         android:name=".KirayaApp"
         android:allowBackup="false"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@drawable/ic_launcher_playstore"
         android:label="@string/app_name"
-        android:roundIcon="@mipmap/ic_launcher_round"
+        android:roundIcon="@drawable/ic_launcher_playstore"
         android:localeConfig="@xml/locales_config"
         android:supportsRtl="true"
         android:theme="@style/Theme.KirayaDiary">

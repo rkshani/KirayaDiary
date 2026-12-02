@@ -391,11 +391,11 @@
 
     <!-- Onboarding -->
     <string name="onboarding_1_title">کرایہ ڈائری میں خوش آمدید</string>
-    <string name="onboarding_1_body">اپنی تمام جائیدادیں، فلیٹ، دکانیں اور کرایہ دار ایک جگہ رکھیں۔ اپنی زبان چنیں۔</string>
+    <string name="onboarding_1_body">اپنی تمام جائیدادیں، فلیٹ، دکانیں اور کرایہ دار ایک جگہ رکھیں۔</string>
     <string name="onboarding_2_title">کرایہ، بل اور رسیدیں</string>
-    <string name="onboarding_2_body">کرایہ ہر مہینے خود شامل ہوتا ہے۔ ادائیگیاں درج کریں، بجلی اور گیس کے بل تقسیم کریں، اور واٹس ایپ پر رسید اور یاد دہانی بھیجیں۔</string>
+    <string name="onboarding_2_body">کرایہ ہر مہینے خود شامل ہوتا ہے۔ ادائیگیاں درج کریں، بجلی اور گیس کے بل تقسیم کریں، اور واٹس ایپ پر رسید بھیجیں۔</string>
     <string name="onboarding_3_title">محفوظ اور آف لائن</string>
-    <string name="onboarding_3_body">آپ کا ڈیٹا آپ کے فون میں رہتا ہے۔ انٹرنیٹ کی ضرورت نہیں۔ ایپ کو پن سے لاک کریں اور بیک اپ فائل رکھیں۔</string>
+    <string name="onboarding_3_body">آپ کا ڈیٹا آپ کے فون میں رہتا ہے۔ انٹرنیٹ کی ضرورت نہیں۔ حفاظت کے لیے بیک اپ فائل رکھیں۔</string>
     <string name="onboarding_skip">چھوڑیں</string>
     <string name="onboarding_next">آگے</string>
     <string name="onboarding_start">شروع کریں</string>

@@ -56,7 +56,7 @@ private val pages = listOf(
     Page(R.drawable.ic_lock, R.string.onboarding_3_title, R.string.onboarding_3_body),
 )
 
-/** Three intro pages shown on first launch. Page 1 picks the language, page 3 asks the landlord's name. */
+/** Three intro pages shown on first launch. Page 3 asks the landlord's name. */
 @Composable
 fun OnboardingScreen(viewModel: SettingsViewModel = hiltViewModel()) {
     val settings by viewModel.settings.collectAsStateWithLifecycle()
@@ -105,7 +105,8 @@ fun OnboardingScreen(viewModel: SettingsViewModel = hiltViewModel()) {
                     )
                     Spacer(Modifier.height(24.dp))
                     when (index) {
-                        0 -> Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        // Language choice is hidden while the app is English-only. Turn back on with Urdu:
+                        /* 0 -> Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                             listOf("en" to R.string.language_english, "ur" to R.string.language_urdu).forEach { (code, label) ->
                                 FilterChip(
                                     selected = settings.appLanguage == code,
@@ -118,7 +119,7 @@ fun OnboardingScreen(viewModel: SettingsViewModel = hiltViewModel()) {
                                     label = { Text(stringResource(label)) },
                                 )
                             }
-                        }
+                        } */
                         2 -> TextInput(
                             value = name,
                             onValueChange = { name = it },

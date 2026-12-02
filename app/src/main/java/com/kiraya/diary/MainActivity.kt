@@ -16,6 +16,7 @@ import com.kiraya.diary.domain.model.ThemeMode
 import com.kiraya.diary.ui.KirayaAppRoot
 import com.kiraya.diary.ui.components.LocalMoneyDisplay
 import com.kiraya.diary.ui.components.MoneyDisplay
+import com.kiraya.diary.ui.onboarding.OnboardingScreen
 import com.kiraya.diary.ui.theme.KirayaTheme
 import dagger.hilt.android.AndroidEntryPoint
 
@@ -48,7 +49,7 @@ class MainActivity : FragmentActivity() {
                         hidden = s.hideAmounts,
                     ),
                 ) {
-                    // Onboarding and the app lock are hidden for now. Turn back on in a later update:
+                    // The app lock is hidden for now. Turn back on in a later update:
                     // if (!s.onboardingDone) {
                     //     OnboardingScreen()
                     // } else if (s.lockEnabled && s.hasPin && !unlocked) {
@@ -60,7 +61,11 @@ class MainActivity : FragmentActivity() {
                     // } else {
                     //     KirayaAppRoot()
                     // }
-                    KirayaAppRoot()
+                    if (!s.onboardingDone) {
+                        OnboardingScreen()
+                    } else {
+                        KirayaAppRoot()
+                    }
                 }
             }
         }
